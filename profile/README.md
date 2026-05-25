@@ -99,6 +99,17 @@ Camada de integração usada durante a transição do legado e integrações ext
 
 ---
 
+### 📦 Repositórios principais
+
+| Repo | Descrição | Atividade |
+|------|----------|----------|
+| trykat-erp | ERP central | 🔥 Alta |
+| trykat-track | Logística | 🔥 Alta |
+| trykat-partners | Portal parceiros | ⚡ Média |
+| trykat-sync | Integrações | ⚡ Média |
+
+---
+
 ### 🎯 Objetivo
 
 Substituir completamente o sistema legado por uma arquitetura moderna, escalável e desacoplada, mantendo a operação contínua durante toda a transição.
